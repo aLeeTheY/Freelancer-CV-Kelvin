@@ -1,6 +1,13 @@
 @import "./reset.css";
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 
+html {
+    overflow-x: hidden !important;
+    overflow-y: auto;
+
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: "Poppins", sans-serif;
     font-size: 14px;
@@ -35,6 +42,10 @@ body {
     align-items: flex-end;
 
     margin-bottom: 76px;
+}
+
+.header-row {
+    overflow: hidden !important;
 }
 
 .logo {
@@ -78,6 +89,7 @@ body {
 
 /* Nav */
 .nav {
+    /* overflow: hidden; */
 }
 
 .nav__list {
@@ -166,7 +178,7 @@ body {
 }
 
 .service-card {
-    min-width: 315px;
+    min-width: 260px;
     flex: 1 1 0;
 }
 
@@ -263,7 +275,9 @@ body {
     font-size: 18px;
     color: #fff;
 
-    transition: background-color 0.2s ease-in, top 0.2s ease-in;
+    transition:
+        background-color 0.2s ease-in,
+        top 0.2s ease-in;
 }
 
 .btn:hover,
