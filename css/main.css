@@ -1,7 +1,16 @@
 @import "./reset.css";
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 
+html {
+    overflow-x: hidden !important;
+    overflow-y: auto;
+
+    scroll-behavior: smooth;
+}
+
 body {
+    position: relative;
+
     font-family: "Poppins", sans-serif;
     font-size: 14px;
     font-weight: 400;
@@ -78,6 +87,7 @@ body {
 
 /* Nav */
 .nav {
+    /* overflow: hidden; */
 }
 
 .nav__list {
